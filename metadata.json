@@ -1,0 +1,6 @@
+{
+  "name": "MEDORA HEALTH — Remote Patient Monitoring & Computer Vision Platform",
+  "description": "Enterprise-grade hospital remote patient monitoring platform combining live vital sign telemetry, AI-assisted computer vision room monitoring, and clinical decision support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

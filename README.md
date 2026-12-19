@@ -1,2 +1,20 @@
-# AI-Hospital-Emergency-Alert-system-
-I made  AI-powered Covid-19 Emergency Monitoring System for Healthcare workers . As a volunteer  How does the System work ?  1) Uses Computer Vision alongside Data Processing with AI inference to optimize the patient treatment  2) Other Features include (a Full ERP)
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/33ba5bde-c909-4277-82fe-95e2001b6570
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
